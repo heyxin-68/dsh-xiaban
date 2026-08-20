@@ -1,0 +1,6 @@
+node_modules/
+.pnpm-store/
+*.tgz
+*.tsbuildinfo
+AGENTS.md
+CLAUDE.local.md

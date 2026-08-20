@@ -1,0 +1,7 @@
+# dsh-xiaban 的 DSH Profile Bundle 加载条目。
+# package.json 通过 dsh.bundle.patch 指向本文件；`dsh plugin add`
+# 会把条目合并进目标 profile，无需用户手工编辑配置。
+
+- insert:
+    - id: xiaban
+      name: dsh-xiaban
