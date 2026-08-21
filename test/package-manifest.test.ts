@@ -21,7 +21,7 @@ interface PackageManifest {
 const manifest = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as PackageManifest
 
 test('发布清单声明可安装的 DSH bundle 与 Web 客户端', () => {
-  assert.equal(manifest.name, 'dsh-xiaban')
+  assert.equal(manifest.name, 'dsh-workbuddy')
   assert.equal(manifest.dsh?.bundle?.patch, './cordis.patch.yml')
   assert.equal(manifest.dsh?.client?.platform, 'web')
 })
@@ -41,10 +41,10 @@ test('官方 DSH 包由宿主提供，发布元数据完整', () => {
   assert.equal(manifest.license, 'MIT')
   assert.deepEqual(manifest.repository, {
     type: 'git',
-    url: 'git+https://github.com/heyxin-68/dsh-xiaban.git',
+    url: 'git+https://github.com/heyxin-68/dsh-workbuddy.git',
   })
-  assert.equal(manifest.homepage, 'https://github.com/heyxin-68/dsh-xiaban#readme')
-  assert.equal(manifest.bugs?.url, 'https://github.com/heyxin-68/dsh-xiaban/issues')
+  assert.equal(manifest.homepage, 'https://github.com/heyxin-68/dsh-workbuddy#readme')
+  assert.equal(manifest.bugs?.url, 'https://github.com/heyxin-68/dsh-workbuddy/issues')
   assert.equal(manifest.engines?.node, '>=22.19.0')
   assert.equal(manifest.dependencies?.['@deepseek-ai/dsh-settings'], undefined)
   assert.equal(manifest.dependencies?.['@deepseek-ai/schemastery'], undefined)

@@ -1,16 +1,16 @@
 {
-  "name": "dsh-xiaban",
+  "name": "dsh-workbuddy",
   "version": "0.1.0",
   "description": "DSH 下班倒计时：有效工时进度、久坐提醒、下班庆祝与三种文案风格。",
   "type": "module",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/heyxin-68/dsh-xiaban.git"
+    "url": "git+https://github.com/heyxin-68/dsh-workbuddy.git"
   },
-  "homepage": "https://github.com/heyxin-68/dsh-xiaban#readme",
+  "homepage": "https://github.com/heyxin-68/dsh-workbuddy#readme",
   "bugs": {
-    "url": "https://github.com/heyxin-68/dsh-xiaban/issues"
+    "url": "https://github.com/heyxin-68/dsh-workbuddy/issues"
   },
   "keywords": [
     "deepseek-harness",

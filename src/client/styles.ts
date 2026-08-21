@@ -1,5 +1,5 @@
 /**
- * dsh-xiaban 全部样式。
+ * dsh-workbuddy 全部样式。
  *
  * 颜色走 DSH 设计令牌（--dsw-alias-*），随亮/暗主题自动适配。
  * 类名统一 xb- 前缀，避免与宿主样式冲突。

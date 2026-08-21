@@ -1,5 +1,5 @@
 /**
- * dsh-xiaban 浏览器半侧入口。
+ * dsh-workbuddy 浏览器半侧入口。
  *
  * 注册三处：
  * 1. sidebar.footer.action —— 侧栏底部倒计时 chip（点击展开面板）；
@@ -17,10 +17,10 @@ import { XiabanSettingsCard } from './XiabanSettingsCard.tsx'
 import { XIABAN_SETTINGS_NAMESPACE } from '../namespace.ts'
 
 // CSS 必须在 factory 物化时注入（bundle 加载本身没有副作用窗口）
-const CSS_TAG_ID = 'dsh-xiaban/xiaban.css'
+const CSS_TAG_ID = 'dsh-workbuddy/xiaban.css'
 if (typeof document !== 'undefined' && document.querySelector('style[data-plugin-css=' + JSON.stringify(CSS_TAG_ID) + ']') === null) {
   const tag = document.createElement('style')
-  tag.dataset.plugin = 'dsh-xiaban'
+  tag.dataset.plugin = 'dsh-workbuddy'
   tag.dataset.pluginCss = CSS_TAG_ID
   tag.textContent = XIABAN_CSS
   document.head.appendChild(tag)

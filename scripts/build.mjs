@@ -56,7 +56,7 @@ esbuild([
 const body = readFileSync(bodyPath, 'utf8')
 const wrapped = [
   'window.__ModuleLoader__.load({',
-  '\tid: "dsh-xiaban",',
+  '\tid: "dsh-workbuddy",',
   '\tfactory: (require) => {',
   '\t\tvar module = { exports: {} };',
   '\t\tvar exports = module.exports;',

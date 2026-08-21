@@ -1,4 +1,4 @@
-# dsh-xiaban 🐂
+# dsh-workbuddy 🐂
 
 > 今天还有多久下班？
 
@@ -89,13 +89,13 @@
 从 GitHub 安装：
 
 ```sh
-dsh plugin --profile web add github:heyxin-68/dsh-xiaban
+dsh plugin --profile web add github:heyxin-68/dsh-workbuddy
 ```
 
 发布到 npm 后也可以直接按包名安装：
 
 ```sh
-dsh plugin --profile web add dsh-xiaban
+dsh plugin --profile web add dsh-workbuddy
 ```
 
 本地开发时使用 link 安装：

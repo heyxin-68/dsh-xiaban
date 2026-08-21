@@ -23,7 +23,7 @@ const STAND_UP_NOTIFICATION_BODY = '起来走两分钟。顺便喝口水。'
 const OFF_WORK_NOTIFICATION_TITLE = '🎉 下班！'
 const OFF_WORK_NOTIFICATION_BODY = '你今天已经失去了继续工作的权限。'
 
-const REMINDER_LOG_KEY = 'dsh-xiaban:reminder-log'
+const REMINDER_LOG_KEY = 'dsh-workbuddy:reminder-log'
 /** tick 间隔超过该值视为休眠/挂起，跨越的边界静默同步而不触发。 */
 const WAKE_GAP_MS = 120_000
 /** 下班庆祝动画时长（方案 §11：3～5 秒）。 */

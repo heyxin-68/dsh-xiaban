@@ -1,5 +1,5 @@
 /**
- * dsh-xiaban 核心类型定义。
+ * dsh-workbuddy 核心类型定义。
  * 核心层（src/core、src/config）不依赖 React、不依赖 DSH，只依赖本文件。
  */
 
